@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Nuevo Usuario - Build X Pro</title>
+</head>
+<body>
+  <h1>Nuevo Usuario</h1>
+  <form th:action="@{/usuarios/guardar}" th:object="${usuario}" method="post">
+    <label>Nombre: <input th:field="*{nombre}" required/></label><br/>
+    <label>Correo: <input th:field="*{correo}" type="email"/></label><br/>
+    <label>Usuario: <input th:field="*{usuario}" required/></label><br/>
+    <button type="submit">Guardar</button>
+  </form>
+  <p><a th:href="@{/usuarios}">Volver a la lista</a></p>
+</body>
+</html>

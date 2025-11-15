@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+  <meta charset="UTF-8">
+  <title>Usuarios - Build X Pro</title>
+</head>
+<body>
+  <h1>Usuarios</h1>
+  <a th:href="@{/usuarios/nuevo}">Nuevo Usuario</a>
+  <table border="1" cellpadding="6" cellspacing="0">
+    <tr><th>ID</th><th>Nombre</th><th>Correo</th><th>Usuario</th><th>Acción</th></tr>
+    <tr th:each="u : ${usuarios}">
+      <td th:text="${u.idUsuario}">1</td>
+      <td th:text="${u.nombre}">Nombre</td>
+      <td th:text="${u.correo}">correo</td>
+      <td th:text="${u.usuario}">usuario</td>
+      <td>
+        <a th:href="@{|/usuarios/eliminar/${u.idUsuario}|}" onclick="return confirm('Eliminar?')">Eliminar</a>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>

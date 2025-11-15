@@ -1,0 +1,4 @@
+com\buildxpro\model\Usuario.class
+com\buildxpro\dao\UsuarioDAO.class
+com\buildxpro\controller\UsuarioController.class
+com\buildxpro\BuildxproSpringbootApplication.class
